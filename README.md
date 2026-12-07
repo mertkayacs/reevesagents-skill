@@ -35,6 +35,10 @@
 
 reevesagents-skill teaches an AI coding CLI to start, read and steer other coding CLIs through [reevesagents](https://github.com/mertkayacs/reevesagents). It ships one `SKILL.md`, plugin manifests for Claude Code, Codex, Kimi Code and Gemini CLI, and an `install.sh` for skill folders. Every plugin starts a single program, `reevesagents mcp`, from your own PATH.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/reevesagents-skill/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/reevesagents-skill" alt="Avatars of the people who contributed to ReevesAgents"></a>
+</p>
+
 ---
 
 ## Why reevesagents-skill
