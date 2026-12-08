@@ -9,7 +9,7 @@ set -eu
 
 NAME="reevesagents"
 # Resolve the directory this script lives in, so it works from any working dir.
-SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+SCRIPT_DIR=$(CDPATH="" cd -- "$(dirname -- "$0")" && pwd)
 SRC="$SCRIPT_DIR/skills/$NAME/SKILL.md"
 HOME_DIR="${HOME:?HOME is not set}"
 
