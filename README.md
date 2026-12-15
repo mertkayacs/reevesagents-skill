@@ -42,6 +42,14 @@ reevesagents-skill teaches an AI coding CLI to start, read and steer other codin
 
 ---
 
+## Sponsors
+
+Want to support us? For sponsorship inquiries: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20reevesagents-skill)**
+
+We need your support to share this work with the world.
+
+<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20reevesagents-skill"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-en.svg" alt="Your logo here" width="240" height="80"></a>
+
 ## Why reevesagents-skill
 
 The skill gives your host CLI the steps to run a team. reevesagents runs the terminals.
@@ -192,3 +200,7 @@ If reevesagents-skill is useful to you, a ⭐ helps other people find it.
 **More from [Mert Kaya](https://mertkayacs.com/?utm_source=github&utm_medium=readme&utm_campaign=reevesagents-skill-repo&utm_content=more-from) and [Eschatia Labs](https://eschatialabs.com/?utm_source=github&utm_medium=readme&utm_campaign=reevesagents-skill-repo&utm_content=more-from):** [Deixis](https://github.com/EschatiaLabs/Deixis), [ReevesAgents](https://github.com/mertkayacs/reevesagents), [xdfdet](https://github.com/mertkayacs/xdfdet), [postkitty](https://github.com/mertkayacs/postkitty), [Ultra Mod](https://github.com/mertkayacs/ultramod), [JevAlt](https://github.com/mertkayacs/jevalt).
 
 [![views](https://hits.sh/github.com/mertkayacs/reevesagents-skill.svg?view=today-total&style=flat-square&label=views&color=006D77&labelColor=1A202C)](https://reevesagents.mertkayacs.com/?utm_source=github&utm_medium=readme&utm_campaign=reevesagents-skill-repo&utm_content=views-badge)
+
+---
+
+<sub>Like this project? [Become a sponsor](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20reevesagents-skill) and see your company or product here.</sub>
