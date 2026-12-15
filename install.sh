@@ -8,6 +8,16 @@
 set -eu
 
 NAME="reevesagents"
+if [ "$#" -gt 1 ]; then
+  echo "usage: $0 [install|uninstall]" >&2
+  exit 2
+fi
+ACTION="${1:-install}"
+case "$ACTION" in
+  install|uninstall) ;;
+  *) echo "usage: $0 [install|uninstall]" >&2; exit 2 ;;
+esac
+
 # Resolve the directory this script lives in, so it works from any working dir.
 SCRIPT_DIR=$(CDPATH="" cd -- "$(dirname -- "$0")" && pwd)
 SRC="$SCRIPT_DIR/skills/$NAME/SKILL.md"
@@ -15,7 +25,7 @@ HOME_DIR="${HOME:?HOME is not set}"
 
 TARGETS="$HOME_DIR/.claude/skills/$NAME $HOME_DIR/.agents/skills/$NAME"
 
-if [ "${1:-install}" = "uninstall" ]; then
+if [ "$ACTION" = "uninstall" ]; then
   for dir in $TARGETS; do
     rm -rf "$dir"
     echo "removed $dir"
