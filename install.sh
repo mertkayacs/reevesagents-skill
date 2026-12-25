@@ -23,10 +23,12 @@ SCRIPT_DIR=$(CDPATH="" cd -- "$(dirname -- "$0")" && pwd)
 SRC="$SCRIPT_DIR/skills/$NAME/SKILL.md"
 HOME_DIR="${HOME:?HOME is not set}"
 
-TARGETS="$HOME_DIR/.claude/skills/$NAME $HOME_DIR/.agents/skills/$NAME"
+# Keep each destination as a distinct quoted path so a HOME containing
+# spaces is not word-split into truncated paths.
+set -- "$HOME_DIR/.claude/skills/$NAME" "$HOME_DIR/.agents/skills/$NAME"
 
 if [ "$ACTION" = "uninstall" ]; then
-  for dir in $TARGETS; do
+  for dir in "$@"; do
     rm -rf "$dir"
     echo "removed $dir"
   done
@@ -35,7 +37,7 @@ if [ "$ACTION" = "uninstall" ]; then
 fi
 
 [ -f "$SRC" ] || { echo "error: $SRC not found" >&2; exit 1; }
-for dir in $TARGETS; do
+for dir in "$@"; do
   mkdir -p "$dir"
   cp "$SRC" "$dir/SKILL.md"
   echo "installed $dir/SKILL.md"
