@@ -57,6 +57,7 @@ Add "permissions": "skip" to a spawn only if the user explicitly asked for it.
   agent cap (max_agents) and the auto-reap age (max_lifetime_ms; 0 disables it).
 - request_approval / resolve_approval gate a risky action behind a human or another
   agent before it runs.
+- Presets save a useful team line-up: list_presets shows saved presets, save_preset stores a live run under a name, and start_preset relaunches it. Example: save_preset { "run_id": "...", "name": "review-team" }, then start_preset { "name": "review-team" }.
 
 ## Notes
 - send_text types but does not submit; always follow it with send_key enter.
