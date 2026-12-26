@@ -198,3 +198,8 @@ If reevesagents-skill is useful to you, a ⭐ helps other people find it.
 ---
 
 <sub>Like this project? [Become a sponsor](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20reevesagents-skill) and see your company or product here.</sub>
+
+
+## Troubleshooting
+
+If the plugin does not load or a command fails to start, see the [troubleshooting guide](docs/troubleshooting.md).
