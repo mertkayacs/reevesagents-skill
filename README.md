@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img alt="Plugin version: 1.0.1" src="https://img.shields.io/badge/plugin-1.0.1-006D77?style=flat-square">
+  <img alt="Plugin version: 1.0.3" src="https://img.shields.io/badge/plugin-1.0.3-006D77?style=flat-square">
   <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-3b82f6?style=flat-square"></a>
   <a href="https://github.com/mertkayacs/reevesagents-skill/actions/workflows/shellcheck.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/mertkayacs/reevesagents-skill/shellcheck.yml?branch=master&style=flat-square&label=CI"></a>
   <img alt="MCP skill" src="https://img.shields.io/badge/MCP%20skill-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white">
