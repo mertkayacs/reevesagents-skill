@@ -1,9 +1,10 @@
 # Troubleshooting
 
-Use this guide when the reevesagents plugin or skill does not load, a command is missing, or an agent cannot reach the local control plane.
+Use this guide when the reevesagents plugin or skill does not load, a command is missing, or a worker cannot start.
 
 ## First checks
 
+- Run `reevesagents doctor` first. It shows whether Node, tmux and the coding CLIs are found.
 - Confirm the host you installed for: Claude Code, Codex, Kimi Code or Gemini CLI. The manifests and install paths differ by host.
 - Note the plugin version or commit, host version, operating system and whether you installed from a marketplace, a local checkout or `install.sh`.
 - Restart the host after installing or updating the plugin, then check that the reevesagents commands or skills are listed.
@@ -16,12 +17,13 @@ Use this guide when the reevesagents plugin or skill does not load, a command is
 - Validate any manifest you edited locally as JSON before restarting the host.
 - If a marketplace install looks stale, remove and reinstall the plugin, then restart the host.
 
-## Commands run but cannot connect
+## Commands fail to start
 
-- Confirm the reevesagents control plane or daemon expected by the skill is running and reachable from the host process.
-- Check that environment variables or config files point to the intended local endpoint and workspace.
-- Try the underlying command in a terminal outside the agent host. If it fails there too, include that output in the report.
-- Note whether the failure is authentication, connection refused, a timeout or a command that is not found. Each points to a different layer.
+There is no daemon or endpoint to connect to. The plugin starts `reevesagents mcp` from your PATH and talks to it over stdio. If that fails, check the following:
+
+- `reevesagents` is not installed, or not on the PATH of the host CLI. Fix this with `npm install -g reevesagents`, then restart the host so it picks up the new PATH.
+- Run `reevesagents doctor` to see whether Node, tmux and the coding CLIs are found.
+- A worker CLI is not signed in. Run that CLI once by hand and log in, then try again.
 
 ## Reporting a problem
 
