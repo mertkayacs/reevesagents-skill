@@ -50,6 +50,10 @@ Add "permissions": "skip" to a spawn only if the user explicitly asked for it.
 
 ## Housekeeping
 - list shows every live run and agent; list_history shows ended ones.
+- delete { agent_id } removes an ended agent, delete_run { run_id } removes an ended
+  run, and delete_history { id } removes an archived history record. Each identifier
+  comes from list for live records or list_history for ended records. kill, stop and
+  reap end live work; deletion only removes records that have already ended.
 - reap ends zombie agents: any whose tmux window died, plus any older than
   max_lifetime_ms. reevesagents also reaps in the background, but call reap to force
   an immediate sweep.
