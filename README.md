@@ -134,6 +134,12 @@ codex plugin marketplace add mertkayacs/reevesagents-skill
 codex plugin add reevesagents@mertkayacs
 ```
 
+Kimi Code, inside a `kimi` session. Choose **Trust and install** when it asks, then run `/reload`:
+
+```text
+/plugins install https://github.com/mertkayacs/reevesagents-skill
+```
+
 Gemini CLI:
 
 ```sh
