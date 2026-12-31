@@ -102,7 +102,7 @@ The skill gives your host CLI the steps to run a team. reevesagents runs the ter
 
 **Contents**
 
-- [SKILL.md](skills/reevesagents/SKILL.md): the drive loop (list providers, spawn, read, send text then press enter, kill or stop), a worked example and how to spawn a team.
+- [SKILL.md](skills/reevesagents/SKILL.md): the drive loop (list providers, spawn, read, send text then press enter, kill or stop), a worked example, how to spawn a team and how to add an agent to an existing run.
 - [install.sh](install.sh) copies the skill to `~/.claude/skills/reevesagents` and `~/.agents/skills/reevesagents`, and `./install.sh uninstall` removes both.
 - Manifests for Claude Code ([.claude-plugin](.claude-plugin/plugin.json)), Codex ([.codex-plugin](.codex-plugin/plugin.json)), Kimi Code ([kimi.plugin.json](kimi.plugin.json)) and Gemini CLI ([gemini-extension.json](gemini-extension.json)), plus [.mcp.json](.mcp.json).
 
