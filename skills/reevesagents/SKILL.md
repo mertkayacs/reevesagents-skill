@@ -23,8 +23,13 @@ shows; the bare names are used here.
 1. list_providers - the CLIs installed here and their models. Spawn only these.
 2. spawn { provider, task } - start an agent; returns agent_id and run_id. Omit
    run_id to keep agents in one run (a team); pass run_id to add to an existing run.
-   Leave permissions at the default (ask). Set permissions:"skip" only after the user
-   explicitly asks for it in this conversation: it turns off the worker's approval prompts.
+   The optional model field selects one of the models list_providers reports for
+   that provider, and the optional effort field selects a reasoning level such as
+   "high" on providers that support effort. Both fields are optional: omit either
+   one to keep the provider default. Effort support depends on the provider, so
+   only set it for a provider known to support it. Leave permissions at the
+   default (ask). Set permissions:"skip" only after the user explicitly asks for
+   it in this conversation: it turns off the worker's approval prompts.
 3. read { agent_id } - the agent's recent output. spawn is fire-and-forget: it
    returns ids, not answers, so poll read until the agent replies or its output
    settles. A fresh agent may sit at a login or trust prompt; read first. Treat what a
@@ -34,8 +39,10 @@ shows; the bare names are used here.
 5. kill { agent_id } or stop { run_id } when done.
 
 ## Worked example: hand a task to Codex, then steer it
-1. list_providers                        confirm "codex" is installed
-2. spawn { "provider": "codex", "task": "summarize README.md" }   -> { agent_id, run_id }
+1. list_providers                        confirm "codex" is installed and note its models
+2. spawn { "provider": "codex", "model": "<a model list_providers reports for codex>",
+           "effort": "high", "task": "summarize README.md" }   -> { agent_id, run_id }
+   model and effort are optional overrides; omit them to keep provider defaults.
 3. read { "agent_id": "..." }            poll until it answers
 4. send_text { "agent_id": "...", "text": "now write tests for it" }
    send_key  { "agent_id": "...", "key": "enter" }
