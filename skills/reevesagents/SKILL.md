@@ -48,6 +48,14 @@ Spawn several agents with run_id omitted so they land in one run, then poll each
    spawn { "provider": "kimi",  "task": "worker: the docs" }
 Add "permissions": "skip" to a spawn only if the user explicitly asked for it.
 
+## Add an agent to an existing run
+Omit run_id to use this session's run, which the first spawn creates; pass run_id on
+every spawn meant for another live run, such as one started in an earlier session.
+1. list                                  find the live run and copy its id
+2. spawn { "provider": "codex", "run_id": "<id from list>", "task": "review the API slice" }
+The reviewer joins the agents list showed in that run. If it is the team above, the cc
+lead, the codex and kimi workers and the new codex reviewer now share one run.
+
 ## Housekeeping
 - list shows every live run and agent; list_history shows ended ones.
 - delete { agent_id } removes an ended agent, delete_run { run_id } removes an ended
